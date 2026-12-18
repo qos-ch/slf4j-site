@@ -118,9 +118,13 @@ document.write('</div>');
 document.write('  <div id="header-grid-line-item" class="headerline"></div>');
 
 document.write('<div id="ad" class="top-message">');
-document.write('    <p>Your feedback is requested on <a href="https://github.com/qos-ch/slf4j/discussions/377">changes under consideration</a> for SLF4J version 2.1.0.');
-//document.write('    <p>Need an issue fixed as soon as possible? Consider <a href="'+prefix+'count/champion.html"><i class="fa-regular fa-trophy"></i> championing a release</a>.</p>');
+document.write('    <p><span class="big">&#x1F4CC;</span> Try <a href="'+prefix+'count/ahalog.html">Ahalog (beta)</a>. Your Java applications&apos; logs, collected, indexed and searchable.</p>');
 document.write('</div>');
+ 
+
+//document.write('<div id="ad" class="top-message">');
+//document.write('    <p>Your feedback is requested on <a href="https://github.com/qos-ch/slf4j/discussions/377">changes under consideration</a> for SLF4J version 2.1.0.');
+//document.write('</div>');
 
 //document.write('<div id="ad">');
 //document.write('    <script type="text/javascript" src="'+prefix+'common/templates/ad.js" ></script>');

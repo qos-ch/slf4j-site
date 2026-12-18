@@ -158,12 +158,12 @@ div#ad,
 .horizontal-ad {
     max-height: calc(var(--main-logo-height) * 2);
 }
-
+ 
 .top-message {
-    background-color: #f9f9f9;
-    color: #999;
+    background-color: #fff4e0; /*#FDA;  #f9f9f9; */
+    color: #555; /* #999; */
     text-align: center;
-    border-bottom: 1px solid #EEE;
+    border-bottom: 1px solid #f0c36d; /* #EEE; */
     border-radius: 3px;
 }
 

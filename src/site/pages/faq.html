@@ -1606,27 +1606,28 @@ class Bar {
 
 
     
-      <p>Yes, as of SLF4J 1.6.0, but not in previous versions. The
-      SLF4J API supports parametrization (of 1 or more objects) in the
-      presence of an exception, assuming the exception is the last
-      parameter. Thus,
-    </p>
-    <pre class="prettyprint">String s = "Hello world";
+      <p>If the <b>last parameter</b> to a logger printing method is
+      an exception, then it will be interpreted as an exception
+      instead of an additional unused object parameter. Consider the
+      following example:
+      </p>
+      
+      <pre class="prettyprint">String s = "Hello world";
 try {
-  Integer i = Integer.valueOf(s);
+   Integer i = Integer.valueOf(s);
 } catch (NumberFormatException e) {
-  logger.error("Failed to format {}", s, e);
+   logger.error("Failed to format {}", s, e);
 }</pre>
 
      <p>will print the <code>NumberFormatException</code> with its
-     stack trace as expected. The java compiler will invoke the <a
-     href="http://www.slf4j.org/apidocs/org/slf4j/Logger.html#error%28java.lang.String,%20java.lang.Object,%20java.lang.Object%29">error
+     stack trace. The java compiler will invoke the <a
+     href="https://www.slf4j.org/apidocs/org/slf4j/Logger.html#error(java.lang.String,java.lang.Object,java.lang.Object)">error
      method taking a String and two Object arguments</a>. SLF4J, in
      accordance with the programmer's most probable intention, will
      interpret <code>NumberFormatException</code> instance as a
      throwable instead of an unused <code>Object</code> parameter. In
-     SLF4J versions prior to 1.6.0, the
-     <code>NumberFormatException</code> instance was simply ignored. 
+     SLF4J versions prior to version 1.6.0, the
+     <code>NumberFormatException</code> instance was simply ignored.
      </p>
 
      <p>If the exception is not the last argument, it will be treated

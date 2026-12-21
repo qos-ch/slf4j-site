@@ -70,7 +70,7 @@ function insertLogoAndMenu() {
 }
 
 // google add script 
-document.write('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6731569547319298" crossorigin="anonymous"></script>');
+//document.write('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6731569547319298" crossorigin="anonymous"></script>');
 
 document.write('<link rel="stylesheet" type="text/css" href="'+prefix+'common/css/site3.css"/>');
 document.write('<link rel="stylesheet" type="text/css" href="'+prefix+'css/menu2.css"/>');

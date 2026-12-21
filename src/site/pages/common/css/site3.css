@@ -53,10 +53,9 @@ table {
         margin-right: auto;
     }
 
-/*    div#ad,
-    .horizontal-ad {
+    div#ad, .horizontal-ad {
         max-height: calc(var(--main-logo-height) * 2);
-    }*/
+    }
 
     #header, #content {
         max-width: var(--max-width-on-wide-screen);
@@ -159,9 +158,11 @@ div#ad {
 
 div#ad,
 .horizontal-ad {
+    /** causes overflow on mobile phones
     max-height: calc(var(--main-logo-height) * 2);
+    */
 }
- 
+  
 .top-message {
     background-color: #fff4e0; /*#FDA;  #f9f9f9; */
     color: #555; /* #999; */
